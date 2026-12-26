@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="psaltes — Ancient Verse &amp; Living Code">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="50%" stop-color="#12192b" />
+      <stop offset="100%" stop-color="#191624" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#e3c178" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#c9a254" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0b101b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b68d40" />
+      <stop offset="50%" stop-color="#f2dc9b" />
+      <stop offset="100%" stop-color="#b68d40" />
+    </linearGradient>
+    <linearGradient id="divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e8cc84" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="960" height="320" rx="18" fill="url(#bg)" />
+  <rect x="0" y="0" width="960" height="320" rx="18" fill="url(#halo)" />
+
+  <!-- Double Manuscript Frame -->
+  <rect x="14" y="14" width="932" height="292" rx="12" fill="none" stroke="url(#gold)" stroke-width="1.2" stroke-opacity="0.55" />
+  <rect x="22" y="22" width="916" height="276" rx="8" fill="none" stroke="#e8cc84" stroke-width="0.6" stroke-opacity="0.28" />
+
+  <!-- Corner Ornaments -->
+  <g stroke="#e8cc84" stroke-width="1.2" fill="none" opacity="0.65">
+    <path d="M 30 46 L 30 30 L 46 30" />
+    <path d="M 914 30 L 930 30 L 930 46" />
+    <path d="M 30 274 L 30 290 L 46 290" />
+    <path d="M 914 290 L 930 290 L 930 274" />
+  </g>
+
+  <!-- Subtle Starlight Field -->
+  <g fill="#f3dfb0">
+    <circle cx="118" cy="76" r="1.4" opacity="0.6" />
+    <circle cx="182" cy="128" r="1.0" opacity="0.35" />
+    <circle cx="94" cy="214" r="1.2" opacity="0.45" />
+    <circle cx="228" cy="242" r="1.5" opacity="0.4" />
+    <circle cx="748" cy="74" r="1.3" opacity="0.55" />
+    <circle cx="836" cy="112" r="1.6" opacity="0.5" />
+    <circle cx="862" cy="222" r="1.1" opacity="0.4" />
+    <circle cx="774" cy="248" r="1.4" opacity="0.45" />
+    <circle cx="310" cy="64" r="0.9" opacity="0.35" />
+    <circle cx="656" cy="62" r="1.0" opacity="0.4" />
+  </g>
+
+  <!-- Minimalist Ancient Lyre Emblem (top center) -->
+  <g transform="translate(480, 74)" stroke="url(#gold)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle halo ring -->
+    <circle cx="0" cy="0" r="28" stroke="#e8cc84" stroke-width="0.7" stroke-opacity="0.35" />
+    <!-- Lyre crossbar -->
+    <line x1="-15" y1="-12" x2="15" y2="-12" stroke-width="1.8" />
+    <!-- Lyre arms -->
+    <path d="M -13 -14 C -20 -4, -18 10, -8 15 L 8 15 C 18 10, 20 -4, 13 -14" stroke-width="1.8" />
+    <!-- Base -->
+    <path d="M -9 15 Q 0 20 9 15" stroke-width="1.8" />
+    <!-- Strings -->
+    <line x1="-5" y1="-12" x2="-4" y2="15" stroke-width="0.9" stroke-opacity="0.85" />
+    <line x1="0" y1="-12" x2="0" y2="15" stroke-width="0.9" stroke-opacity="0.95" />
+    <line x1="5" y1="-12" x2="4" y2="15" stroke-width="0.9" stroke-opacity="0.85" />
+  </g>
+
+  <!-- Main Title -->
+  <text x="480" y="164" text-anchor="middle" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="400" letter-spacing="14">PSALTES</text>
+
+  <!-- Greek & Latin Subtitle -->
+  <text x="480" y="198" text-anchor="middle" fill="#d9ccb0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" letter-spacing="3.5" opacity="0.92">ψάλτης  ·  Singer of Psalms  ·  Codex &amp; Verse</text>
+
+  <!-- Ornamental Divider -->
+  <line x1="250" y1="222" x2="710" y2="222" stroke="url(#divider)" stroke-width="1" />
+  <polygon points="480,217 485,222 480,227 475,222" fill="#e8cc84" opacity="0.9" />
+
+  <!-- Poetic Epigraph -->
+  <text x="480" y="258" text-anchor="middle" fill="#9fb0c9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" letter-spacing="1.8">WEAVING ANCIENT POETRY WITH MODERN MULTI-AGENT CRAFT</text>
+</svg>
